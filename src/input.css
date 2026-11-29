@@ -5,3 +5,33 @@
   --font-secondary: "Inter", sans-serif;
 }
 
+@layer components {
+  .nav-item {
+    @apply h-fit py-2 flex items-center justify-center cursor-pointer;
+  }
+  .hero-image-mask {
+    mask-image:
+      linear-gradient(to top, transparent 5%, black 30%, transparent 75%),
+      radial-gradient(circle at 50% -70%, transparent 60%, black 75%);
+    -webkit-mask-image:
+      linear-gradient(to top, transparent 5%, black 30%, transparent 95%),
+      radial-gradient(circle at 50% -70%, transparent 60%, black 75%);
+    mask-composite: intersect;
+    -webkit-mask-composite: source-in;
+
+    mask-size:
+      100% 100%,
+      100% 100%;
+    -webkit-mask-size:
+      100% 100%,
+      100% 100%;
+    mask-position:
+      center,
+      center top;
+    -webkit-mask-position:
+      center,
+      center top;
+    mask-repeat: no-repeat, no-repeat;
+    -webkit-mask-repeat: no-repeat, no-repeat;
+  }
+}

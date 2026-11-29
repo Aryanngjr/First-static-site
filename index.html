@@ -13,8 +13,78 @@
     <title>Document</title>
   </head>
   <body>
-    
+    <main>
+      <!-- Navbar section -->
+      <section class="w-full h-fit flex items-start justify-center">
+        <nav
+          class="flex items-center justify-between w-full max-w-300 h-20 pr-15 pl-8 py-2"
+        >
+          <div
+            class="logo h-full w-fit flex items-center justify-center overflow-clip cursor-pointer"
+            href="#"
+          >
+            <img
+              class="h-auto w-60 min-w-40 aspect-auto"
+              src="./assets/images/logo.png"
+              alt="Logo images"
+            />
+          </div>
+          <div
+            class="nav-items flex gap-8 justify-end items-center w-full h-full"
+          >
+            <div class="nav-item">
+              <a href="#" class="navlinks">Home</a>
+            </div>
+            <div class="nav-item">
+              <a href="#" class="navlinks">Features</a>
+            </div>
+            <div class="nav-item">
+              <a href="#" class="navlinks">Benefits</a>
+            </div>
+            <div class="nav-item">
+              <a href="#" class="navlinks">Pricing</a>
+            </div>
+            <div class="nav-item">
+              <a href="#" class="navlinks">About</a>
+            </div>
+          </div>
+        </nav>
+      </section>
 
-    <script src="script.js"></script>
+      <!-- Hero section -->
+      <section class="relative h-fit w-full px-20">
+        <img
+          class="absolute w-full -top-1/3 aspect-auto inset-x-0 z-[-1] hero-image-mask"
+          src="./assets/images/hero-image.png"
+          alt=""
+          class="heroImage"
+        />
+        <div class="contentWrapper">
+          <div class="eyebrow"></div>
+
+          <div class="textContent">
+            <h1 class="title">
+              <span class="titleHighlight">Your Cloud, Your Space</span>
+              <br />Run with confidence
+            </h1>
+            <p class="subHeading">
+              Streamline data like big techs and scale with confidence, without
+              any strings attached.
+            </p>
+          </div>
+
+          <div class="buttonWrapper">
+            <button class="primaryButton">Get your free trial now</button>
+            <button class="secondaryButton">Learn more</button>
+          </div>
+
+          <p class="caption">
+            Get your 7 days free trial, No credit card required.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="src/script.js"></script>
   </body>
 </html>
