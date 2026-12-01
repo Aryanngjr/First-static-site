@@ -3,19 +3,39 @@
 @theme {
   --font-primary: "Figtree", sans-serif;
   --font-secondary: "Inter", sans-serif;
+
+  --color-brand: var(--color-blue-500);
+  --color-primary: var(--color-zinc-900);
+  --color-secondary: var(--color-zinc-700);
+  --color-tertiary: var(--color-zinc-500);
 }
 
 @layer components {
+  .logo {
+    @apply h-full w-fit flex items-center justify-center overflow-clip cursor-pointer -ml-6;
+  }
+  .nav-items {
+    @apply absolute -top-full left-0 py-10 px-4 md:relative md:top-0 flex-col md:flex-row flex gap-5 z-10 md:z-0 md:gap-8 justify-end items-center w-full h-fit md:h-full bg-red-400 md:bg-transparent;
+  }
   .nav-item {
     @apply h-fit py-2 flex items-center justify-center cursor-pointer;
+  }
+  .menu-icon {
+    @apply md:hidden bg-zinc-50 px-2 pt-1.5 pb-0 rounded-lg outline-1 outline-white shadow-xs shadow-zinc-900/15;
   }
   .hero-image-mask {
     mask-image:
       linear-gradient(to top, transparent 5%, black 30%, transparent 75%),
-      radial-gradient(circle at 50% -70%, transparent 60%, black 75%);
+      radial-gradient(circle at 50% -70%, transparent 60%, black 80%);
     -webkit-mask-image:
-      linear-gradient(to top, transparent 5%, black 30%, transparent 95%),
-      radial-gradient(circle at 50% -70%, transparent 60%, black 75%);
+      linear-gradient(
+        to top,
+        transparent 4%,
+        rgba(0, 0, 0, 0.3) 20%,
+        black 30%,
+        transparent 96%
+      ),
+      radial-gradient(circle at 50% -70%, transparent 60%, black 80%);
     mask-composite: intersect;
     -webkit-mask-composite: source-in;
 
@@ -33,5 +53,14 @@
       center top;
     mask-repeat: no-repeat, no-repeat;
     -webkit-mask-repeat: no-repeat, no-repeat;
+  }
+  .flex-center {
+    @apply flex items-center justify-center;
+  }
+  .primaryButton {
+    @apply bg-linear-to-tl from-blue-700 to-blue-300 text-zinc-50 text-sm md:text-base px-7 py-3 rounded-full shadow-lg md:shadow-xl shadow-blue-900/20 font-secondary outline-1 outline-blue-300;
+  }
+  .secondaryButton {
+    @apply flex items-center justify-center gap-2 bg-transparent text-secondary w-full md:w-fit text-sm md:text-base px-7 py-3 rounded-full font-secondary outline-blue-500/50 outline-1;
   }
 }
