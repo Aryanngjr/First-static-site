@@ -14,32 +14,28 @@
     <title>Document</title>
   </head>
   <body>
-    <main class="">
+    <main class="relative">
+      <div
+        class="menu-overlay absolute inset-0 bg-zinc-500/30 backdrop-blur-sm h-screen w-screen z-10 opacity-0 pointer-events-none transition-opacity ease-in-out duration-300"
+      ></div>
       <!-- Navbar section -->
       <section class="w-full h-fit flex items-start justify-center">
         <nav
-          class="flex items-center justify-between w-full max-w-300 h-20 px-4 md:px-8 py-2"
+          class="relative flex items-center justify-between w-full max-w-300 h-20 px-4 md:px-8 py-2"
         >
-          <div
-            class="logo"
-            href="#"
-          >
+          <div class="logo" href="#">
             <img
               class="h-auto w-40 md:w-50 lg:w-60 aspect-auto"
               src="./assets/images/logo.png"
               alt="Logo images"
             />
           </div>
-          <div
-            class="menu-icon"
-          >
+          <div class="menu-icon">
             <i
-              class="hgi hgi-stroke hgi-rounded hgi-menu-09 h-fit w-fit text-lg font-semibold text-secondary m-0 p-0"
+              class="hgi hgi-stroke hgi-rounded hgi-menu-09 h-fit w-fit text-lg font-semibold text-secondary m-0 p-0 inline-block transition-transform duration-300 ease-in-out"
             ></i>
           </div>
-          <div
-            class="nav-items"
-          >
+          <div class="nav-items">
             <div class="nav-item">
               <a href="#" class="navlinks">Home</a>
             </div>
