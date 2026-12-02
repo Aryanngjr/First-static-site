@@ -10,13 +10,14 @@
       rel="stylesheet"
     />
     <link href="src/output.css" rel="stylesheet" />
+    <link rel="stylesheet" href="src/custome-styles.css" />
     <link rel="stylesheet" href="https://use.hugeicons.com/font/icons.css" />
     <title>Document</title>
   </head>
   <body>
     <main class="relative">
       <div
-        class="menu-overlay absolute inset-0 bg-zinc-500/30 backdrop-blur-sm h-screen w-screen z-10 opacity-0 pointer-events-none transition-opacity ease-in-out duration-300"
+        class="menu-overlay fixed inset-0 bg-zinc-500/30 backdrop-blur-sm h-screen w-screen z-10 opacity-0 pointer-events-none transition-opacity ease-in-out duration-300"
       ></div>
       <!-- Navbar section -->
       <section class="w-full h-fit flex items-start justify-center">
@@ -57,16 +58,15 @@
 
       <!-- Hero section -->
       <section
-        class="relative h-fit w-full px-4 pt-20 md:p-20 flex items-center justify-center bg-transparent"
+        class="hero relative h-screen w-full px-4 py-30 md:px-20 flex items-start justify-center hero"
       >
         <img
-          class="absolute w-full bottom-[-70%] md:bottom-[-90%] aspect-auto inset-x-0 z-[-1] hero-image-mask"
+          class="w-full aspect-auto bottom-25 md:bottom-[-30%] left-0 right-0 absolute -z-10 hero-image-mask"
           src="./assets/images/hero-image.png"
           alt=""
-          class="heroImage"
         />
         <div
-          class="contentWrapper w-full h-fit flex flex-col items-center justify-center"
+          class="contentWrapper w-full h-fit flex flex-col items-center justify-center z-1"
         >
           <!-- top eyebrow -->
           <div
@@ -82,24 +82,23 @@
             <p
               class="text-[11px] md:text-sm font-secondary leading-none text-zinc-700"
             >
-              Best cloud service provider of the year.
+              Flexible cloud storage for growing teams
             </p>
           </div>
 
           <div class="textContent">
             <h1
-              class="title text-center text-3xl md:text-4xl lg:text-6xl font-semibold font-primary text-pretty tracking-tight capitalize mb-1 md:mb-2 text-zinc-700 mx-auto w-80 md:w-100 lg:w-160"
+              class="title text-center text-3xl md:text-4xl lg:text-6xl font-semibold font-primary text-pretty tracking-tight capitalize mb-2 md:mb-4 text-primary mx-auto w-90 md:w-120 lg:w-180"
             >
-              <span class="titleHighlight text-blue-500"
-                >Your Cloud, Your Space</span
-              >
-              Run with confidence
+              Cloud storage that grows with you.
+              <span class="titleHighlight text-blue-500">Not against you</span>
             </h1>
             <p
-              class="subHeading text-center text-[13px] lg:text-lg leading-normal text-pretty max-w-70 md:max-w-120 w-full mx-auto mb-4 md:mb-8 font-secondary text-tertiary"
+              class="subHeading text-center text-[13px] lg:text-lg leading-normal text-pretty max-w-90 md:max-w-160 w-full mx-auto mb-6 md:mb-8 font-secondary text-tertiary"
             >
-              Streamline data like big techs and scale with confidence, without
-              any strings attached.
+              Flexible cloud storage for growing startups. Scale your storage,
+              keep your costs in check, and stay in control of your data. No
+              long-term commitments.
             </p>
           </div>
 
@@ -120,6 +119,148 @@
           >
             Get your 7 days free trial, No credit card required.
           </p>
+        </div>
+      </section>
+
+      <!-- Logo ticker trust section -->
+      <section
+        class="carousal felx items-center justify-center w-full h-fit mb-10 mt-0 md:mt-30"
+      >
+        <h3
+          class="font-primary text-2xl md:text-3xl font-semibold text-primary text-center text-pretty w-full mx-auto mb-2 leading-tight tracking-tight px-5 max-w-80 md:max-w-110"
+        >
+          Built for teams that are building what's next.
+        </h3>
+        <p
+          class="font-secondary text-base text-secondary text-pretty text-center w-full mx-auto px-5 mb-12 max-w-60 md:max-w-100"
+        >
+          Trusted by brands and startups all over the world.
+        </p>
+        <div class="container">
+          <div class="group">
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/draw-dropbox-logo.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Dropbox</p>
+            </div>
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/git.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Git</p>
+            </div>
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/soundcloud.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Soundcloud</p>
+            </div>
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/meta.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Meta</p>
+            </div>
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/slack.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Slack</p>
+            </div>
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/spotify-logo.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Spotify</p>
+            </div>
+          </div>
+          <div aria-hidden class="group">
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/draw-dropbox-logo.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Dropbox</p>
+            </div>
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/git.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Git</p>
+            </div>
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/soundcloud.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Soundcloud</p>
+            </div>
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/meta.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Meta</p>
+            </div>
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/slack.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Slack</p>
+            </div>
+            <div class="logo-image">
+              <span
+                class="logo-gradient"
+                style="
+                  --logo-mask: url(&quot;../assets/images/Ticker logo/spotify-logo.png&quot;);
+                "
+                aria-hidden="true"
+              ></span>
+              <p>Spotify</p>
+            </div>
+          </div>
         </div>
       </section>
     </main>
